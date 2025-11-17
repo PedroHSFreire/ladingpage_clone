@@ -14,6 +14,7 @@ import FirstFAQ from "@/components/FistFaq";
 import SecondFAQ from "@/components/secondFaq";
 import Subscription from "@/components/subscription";
 import ThirdFAQ from "@/components/thirdFAQ";
+import Footer from "@/components/footer";
 
 export default function Home() {
   const scrollToSubscription = () => {
@@ -34,6 +35,7 @@ export default function Home() {
       <SecondFAQ />
       <Subscription />
       <ThirdFAQ />
+      <Footer />
     </main>
   );
 }
